@@ -1,7 +1,7 @@
 # Ex2
 The second assignment in OPP course
 
-**Names: Saar Barel & Almog Reuveny.**
+**Names: Almog Reuveny & Saar Barel.**
 
 In this assignment, we built a directional weighted graph by data structures.
 We implement the graph methods by playing a pokemon chasing game.
